@@ -33,7 +33,7 @@ bcdedit | findstr /i "path"
 
 ## Findings
 
-- 8 GB RAM — sufficient for Ubuntu Desktop 24.04.2 LTS
+- 8 GB RAM — sufficient for Ubuntu Desktop 24.04 LTS
 - UEFI boot confirmed via bcdedit (.efi paths)
 - x86_64 architecture — confirmed compatible with Ubuntu Desktop
 - 1 TB HDD — ample space for Ubuntu installation
