@@ -13,8 +13,8 @@ documenting practical infrastructure and operating system projects.
 
 | Project | Operating System | Description | Status |
 |---|---|---|---|
-| HP Pavilion Ubuntu Setup | Ubuntu Desktop | Hardware audit and clean OS installation | Migration pending |
-| HP Pavilion Kali Setup | Kali Linux | Hardware compatibility assessment and multi-boot deployment | Planned |
+| [HP Pavilion Ubuntu Setup](hp-pavilion-ubuntu-setup/) | Ubuntu Desktop | Hardware audit and clean OS installation | ✅ Complete |
+| HP Pavilion Kali Setup | Kali Linux | Hardware compatibility assessment and multi-boot deployment | 📋 Planned |
 
 ## Hardware Platforms
 
