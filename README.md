@@ -14,7 +14,7 @@ documenting practical infrastructure and operating system projects.
 | Project | Operating System | Description | Status |
 |---|---|---|---|
 | [HP Pavilion Ubuntu Setup](hp-pavilion-ubuntu-setup/) | Ubuntu Desktop | Hardware audit and clean OS installation | ✅ Complete |
-| HP Pavilion Kali Setup | Kali Linux | Hardware compatibility assessment and multi-boot deployment | 📋 Planned |
+| [HP Pavilion Kali Setup](hp-pavilion-kali-setup/) | Kali Linux | Hardware compatibility assessment and triple-boot deployment | ✅ Complete |
 
 ## Hardware Platforms
 
